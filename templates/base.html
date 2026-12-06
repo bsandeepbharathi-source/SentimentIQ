@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Dashboard{% endblock %} | SentimentIQ</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body data-page="{% block page %}{% endblock %}">
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <div class="app">
+    <!-- ================= Sidebar ================= -->
+    <aside class="sidebar" id="sidebar">
+      <a href="{{ url_for('dashboard') }}" class="brand">
+        <span class="brand-logo"><i class="bi bi-graph-up-arrow"></i></span>
+        <span class="brand-text">SentimentIQ<small>Review Analytics</small></span>
+      </a>
+
+      <nav class="nav">
+        <a href="{{ url_for('dashboard') }}" class="nav-link {% if request.endpoint == 'dashboard' %}active{% endif %}">
+          <i class="bi bi-grid-1x2"></i><span>Dashboard</span>
+        </a>
+        <a href="{{ url_for('analyzer') }}" class="nav-link {% if request.endpoint == 'analyzer' %}active{% endif %}">
+          <i class="bi bi-stars"></i><span>Sentiment Analyzer</span>
+        </a>
+        <a href="{{ url_for('history') }}" class="nav-link {% if request.endpoint == 'history' %}active{% endif %}">
+          <i class="bi bi-clock-history"></i><span>Review History</span>
+        </a>
+        <a href="{{ url_for('analytics') }}" class="nav-link {% if request.endpoint == 'analytics' %}active{% endif %}">
+          <i class="bi bi-bar-chart-line"></i><span>Analytics</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <i class="bi bi-cpu"></i>
+        <div>
+          <strong>ML Model</strong>
+          <p>TF-IDF + Logistic Regression</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ================= Main area ================= -->
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i class="bi bi-list"></i></button>
+        <div class="topbar-title">
+          <h1>{% block heading %}{% endblock %}</h1>
+          <p>{% block subheading %}{% endblock %}</p>
+        </div>
+        <span class="status-pill {{ 'ok' if model_loaded else 'warn' }}">
+          <i class="bi {{ 'bi-check-circle-fill' if model_loaded else 'bi-exclamation-triangle-fill' }}"></i>
+          {{ 'Model ready' if model_loaded else 'Model missing' }}
+        </span>
+      </header>
+
+      <main class="content">
+        {% block content %}{% endblock %}
+      </main>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toastContainer"></div>
+
+  {% block scripts %}{% endblock %}
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block title %}Review History{% endblock %}
+{% block page %}history{% endblock %}
+{% block heading %}Review History{% endblock %}
+{% block subheading %}Every review you have analyzed, saved in the database{% endblock %}
+
+{% block content %}
+<section class="card">
+  <div class="toolbar">
+    <div class="search-box">
+      <i class="bi bi-search"></i>
+      <input type="text" id="searchInput" placeholder="Search reviews...">
+    </div>
+    <select id="sentimentFilter">
+      <option value="">All sentiments</option>
+      <option value="Positive">Positive</option>
+      <option value="Negative">Negative</option>
+      <option value="Neutral">Neutral</option>
+    </select>
+    <button class="btn btn-light" id="refreshBtn"><i class="bi bi-arrow-clockwise"></i> Refresh</button>
+  </div>
+
+  <div class="table-wrap" id="tableWrap">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Customer Review</th>
+          <th>Sentiment</th>
+          <th>Confidence</th>
+          <th>Date &amp; Time</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody id="historyBody"></tbody>
+    </table>
+  </div>
+
+  <div class="empty-state hidden" id="historyEmpty">
+    <i class="bi bi-inbox"></i>
+    <h3 id="historyEmptyTitle">No reviews yet</h3>
+    <p id="historyEmptyText">Analyze a review and it will be listed here.</p>
+    <a href="{{ url_for('analyzer') }}" class="btn btn-primary" id="historyEmptyBtn"><i class="bi bi-stars"></i> Analyze a review</a>
+  </div>
+
+  <div class="pagination-bar hidden" id="paginationBar">
+    <span class="muted" id="pageInfo"></span>
+    <div class="pagination" id="pagination"></div>
+  </div>
+</section>
+{% endblock %}

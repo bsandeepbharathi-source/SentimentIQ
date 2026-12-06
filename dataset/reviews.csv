@@ -1,0 +1,514 @@
+review_text,sentiment,split
+"The zipper broke immediately, so annoying. Does not work as advertised, completely misleading.",Negative,train
+It was an ordinary purchase and works as described.,Neutral,test
+"The instructions are included in English and Spanish. The package contains the device, a charger, and a manual.",Neutral,train
+The app is intuitive and runs without any problems.,Positive,test
+"Mixed feelings, some parts are fine and others could be better. The manual explains the setup in six steps.",Neutral,test
+"Delighted with the service, everything was smooth. Lovely product, great finish and very durable.",Positive,train
+"Dreadful quality and a complete letdown. Worst purchase ever, avoid this seller.",Negative,train
+It is black with a silver logo on the front. It weighs about two kilograms and is made of plastic.,Neutral,test
+The product looks nothing like the pictures.,Negative,test
+"The size was wrong and returning it was a nightmare. Not good at all, I expected much better.",Negative,train
+The color is slightly different from the photo but acceptable.,Neutral,train
+It has a ten inch screen and two USB ports.,Neutral,train
+"I received a defective item and nobody replied to my emails. Does not work as advertised, completely misleading.",Negative,train
+"I love how lightweight and stylish it is. A fantastic gift, the recipient was thrilled.",Positive,train
+"Delighted with the service, everything was smooth.",Positive,train
+It stopped working after a week.,Negative,test
+Best purchase I have made this year. Impressive features at such an affordable price.,Positive,train
+This product is amazing and I really love its quality. I love how lightweight and stylish it is.,Positive,train
+"Do not buy this, it is a total scam.",Negative,train
+It never connected properly and kept disconnecting.,Negative,train
+"Terrible quality, it broke after two days. Customer support was rude and never solved my problem.",Negative,train
+"Overpriced for such low quality. It is noisy, flimsy, and constantly overheats.",Negative,train
+"I received a defective item and nobody replied to my emails. Worst purchase ever, avoid this seller.",Negative,train
+Customer support was rude and never solved my problem. Dreadful quality and a complete letdown.,Negative,train
+Fast delivery and the packaging was perfect. This product is amazing and I really love its quality.,Positive,train
+It never connected properly and kept disconnecting. They charged me twice and ignored my complaint.,Negative,train
+"Excellent value for the money, highly recommended. A fantastic gift, the recipient was thrilled.",Positive,train
+The item is the same as the one shown on the website. It runs on two AA batteries.,Neutral,train
+"It does the job, nothing more and nothing less.",Neutral,train
+Horrible smell and the colors faded after one wash.,Negative,test
+"The app keeps crashing and is very slow. Waste of money, I would not recommend it to anyone.",Negative,train
+"Not worth the price, very frustrating to use. The battery drains within a few hours.",Negative,test
+"Superb performance and very reliable. Really satisfied, it fits perfectly and feels great.",Positive,train
+"Lovely product, great finish and very durable.",Positive,train
+I am extremely happy with this purchase. The colors are vibrant and the material feels premium.,Positive,train
+I have used it a few times so far. The warranty period is one year according to the box.,Neutral,train
+It has a ten inch screen and two USB ports. I have used it a few times so far.,Neutral,train
+Cheap plastic that snapped on the first use. Customer support was rude and never solved my problem.,Negative,train
+Wonderful experience from order to delivery. Very comfortable and easy to use.,Positive,train
+The service was unacceptable and the staff were unhelpful.,Negative,train
+It is a standard model with basic features. The seller shipped it from another city.,Neutral,train
+"Superb performance and very reliable. Worth every penny, I could not be happier.",Positive,train
+Setup took five minutes and it has worked flawlessly since.,Positive,test
+"Five stars, it is exactly what I needed. Really satisfied, it fits perfectly and feels great.",Positive,train
+It runs on two AA batteries. The product arrived yesterday and it is available in three colors.,Neutral,train
+"It is noisy, flimsy, and constantly overheats. Poor performance and the fan is extremely loud.",Negative,train
+Great product and the seller was very responsive. The food was delicious and the portions were generous.,Positive,train
+"Mixed feelings, some parts are fine and others could be better. The price is the same as at other stores.",Neutral,test
+Cheap plastic that snapped on the first use. I am extremely unhappy with this purchase.,Negative,train
+"I bought it for my office and it is on my desk now. There is nothing special about it, it is average.",Neutral,train
+"My family loves it and we use it every day. Lovely product, great finish and very durable.",Positive,train
+"The zipper broke immediately, so annoying. Terrible quality, it broke after two days.",Negative,train
+The warranty period is one year according to the box. It has a ten inch screen and two USB ports.,Neutral,train
+The staff were helpful and polite. The colors are vibrant and the material feels premium.,Positive,train
+It is about the size of a paperback book. The warranty period is one year according to the box.,Neutral,train
+I would definitely buy this again. I love how lightweight and stylish it is.,Positive,train
+It arrived early and in perfect condition.,Positive,train
+"Worst purchase ever, avoid this seller. It is noisy, flimsy, and constantly overheats.",Negative,train
+The product looks nothing like the pictures. The battery drains within a few hours.,Negative,test
+"Best purchase I have made this year. Really satisfied, it fits perfectly and feels great.",Positive,train
+"The software is buggy and freezes all the time. I am disappointed, it is not as good as the reviews said.",Negative,train
+"Terrible quality, it broke after two days.",Negative,train
+"The zipper broke immediately, so annoying.",Negative,train
+"Delighted with the service, everything was smooth. I am extremely happy with this purchase.",Positive,train
+The warranty period is one year according to the box. The app is available for Android and iOS.,Neutral,train
+"Worst purchase ever, avoid this seller. Very uncomfortable and it hurt my hands.",Negative,train
+Impressive features at such an affordable price. The sound quality is outstanding.,Positive,train
+"The device connects through Bluetooth and Wi-Fi. There is nothing special about it, it is average.",Neutral,train
+"I received a defective item and nobody replied to my emails. Waste of money, I would not recommend it to anyone.",Negative,train
+The food was delicious and the portions were generous.,Positive,train
+I love how lightweight and stylish it is.,Positive,train
+"Worst purchase ever, avoid this seller. I received a defective item and nobody replied to my emails.",Negative,train
+Fast delivery and the packaging was perfect.,Positive,train
+The staff were helpful and polite. The food was delicious and the portions were generous.,Positive,train
+"Waste of money, I would not recommend it to anyone. The zipper broke immediately, so annoying.",Negative,train
+The food was delicious and the portions were generous. Superb performance and very reliable.,Positive,train
+I would definitely buy this again. My family loves it and we use it every day.,Positive,train
+It is about the size of a paperback book. Some features are useful and some are not.,Neutral,train
+"It does the job, nothing more and nothing less. Average quality for the price, as expected.",Neutral,train
+The quality exceeded my expectations.,Positive,train
+"Very poor build, the material feels cheap.",Negative,train
+"The service was unacceptable and the staff were unhelpful. Do not buy this, it is a total scam.",Negative,train
+The manual explains the setup in six steps. It is black with a silver logo on the front.,Neutral,test
+Best purchase I have made this year. The quality exceeded my expectations.,Positive,train
+"Worth every penny, I could not be happier. Lovely product, great finish and very durable.",Positive,train
+"It does the job, nothing more and nothing less. The device connects through Bluetooth and Wi-Fi.",Neutral,train
+"Great design, sturdy build, and simple setup. Very comfortable and easy to use.",Positive,train
+It is a standard model with basic features.,Neutral,train
+"Not good at all, I expected much better. The service was unacceptable and the staff were unhelpful.",Negative,train
+I ordered this on Monday and it came in a brown box.,Neutral,train
+"Lovely product, great finish and very durable. Worth every penny, I could not be happier.",Positive,train
+The app is available for Android and iOS. It is a standard model with basic features.,Neutral,train
+Customer support was rude and never solved my problem. Poor performance and the fan is extremely loud.,Negative,train
+"There is nothing special about it, it is average. The item was delivered to the front desk.",Neutral,train
+"Wonderful experience from order to delivery. A fantastic gift, the recipient was thrilled.",Positive,train
+"Bad packaging, missing parts, and no apology. Waste of money, I would not recommend it to anyone.",Negative,train
+"The food was delicious and the portions were generous. Worth every penny, I could not be happier.",Positive,train
+I am extremely unhappy with this purchase. Cheap plastic that snapped on the first use.,Negative,train
+The store is located near the main station. I received an email with the tracking number.,Neutral,train
+Works perfectly and looks fantastic. Setup took five minutes and it has worked flawlessly since.,Positive,test
+The food was cold and the service was slow. I am extremely unhappy with this purchase.,Negative,train
+The manual explains the setup in six steps. It weighs about two kilograms and is made of plastic.,Neutral,test
+It is black with a silver logo on the front. It was an ordinary purchase and works as described.,Neutral,test
+"Awful experience, I want a refund. The delivery was late and the box was damaged.",Negative,train
+"Not worth the price, very frustrating to use. It stopped working after a week.",Negative,test
+Overpriced for such low quality.,Negative,train
+Customer support was rude and never solved my problem. It never connected properly and kept disconnecting.,Negative,train
+"Mixed feelings, some parts are fine and others could be better.",Neutral,test
+"It is noisy, flimsy, and constantly overheats.",Negative,train
+"They charged me twice and ignored my complaint. Do not buy this, it is a total scam.",Negative,train
+It is about the size of a paperback book.,Neutral,train
+"I love how lightweight and stylish it is. Delighted with the service, everything was smooth.",Positive,train
+"There is nothing special about it, it is average. The product is okay, neither good nor bad.",Neutral,train
+The product is very disappointing and I regret buying it. Horrible smell and the colors faded after one wash.,Negative,test
+I ordered this on Monday and it came in a brown box. The menu has vegetarian and non vegetarian options.,Neutral,train
+"There is nothing special about it, it is average. It is a standard model with basic features.",Neutral,train
+The menu has vegetarian and non vegetarian options.,Neutral,train
+"Best purchase I have made this year. Smooth, fast, and a joy to use.",Positive,train
+Delivery took four days. The device connects through Bluetooth and Wi-Fi.,Neutral,train
+"A fantastic gift, the recipient was thrilled. The staff were helpful and polite.",Positive,train
+"There is nothing special about it, it is average. The menu has vegetarian and non vegetarian options.",Neutral,train
+Great product and the seller was very responsive.,Positive,train
+"Bad packaging, missing parts, and no apology. The zipper broke immediately, so annoying.",Negative,train
+"Not good at all, I expected much better.",Negative,train
+"It is about the size of a paperback book. It does the job, nothing more and nothing less.",Neutral,train
+"Five stars, it is exactly what I needed.",Positive,train
+"Mixed feelings, some parts are fine and others could be better. It weighs about two kilograms and is made of plastic.",Neutral,test
+It stopped working after a week. The battery drains within a few hours.,Negative,test
+"Really satisfied, it fits perfectly and feels great. I would definitely buy this again.",Positive,train
+"Setup was confusing and the instructions are useless. Do not buy this, it is a total scam.",Negative,train
+The seller shipped it from another city. The charger is sold separately.,Neutral,train
+I ordered this on Monday and it came in a brown box. It has a ten inch screen and two USB ports.,Neutral,train
+Easy to clean and looks brand new after months.,Positive,test
+Superb performance and very reliable.,Positive,train
+"The size was wrong and returning it was a nightmare. Do not buy this, it is a total scam.",Negative,train
+The food was delicious and the portions were generous. Best purchase I have made this year.,Positive,train
+The service was unacceptable and the staff were unhelpful. Overpriced for such low quality.,Negative,train
+The app is available for Android and iOS. The box was opened and the item was inside.,Neutral,train
+"The menu has vegetarian and non vegetarian options. Average quality for the price, as expected.",Neutral,train
+I received a defective item and nobody replied to my emails. The software is buggy and freezes all the time.,Negative,train
+Superb performance and very reliable. Wonderful experience from order to delivery.,Positive,train
+The product is very disappointing and I regret buying it. The product looks nothing like the pictures.,Negative,test
+I am extremely happy with this purchase. I would definitely buy this again.,Positive,train
+"Delighted with the service, everything was smooth. The sound quality is outstanding.",Positive,train
+"I am disappointed, it is not as good as the reviews said. Terrible quality, it broke after two days.",Negative,train
+"Worst purchase ever, avoid this seller. Setup was confusing and the instructions are useless.",Negative,train
+The app is available for Android and iOS. It runs on two AA batteries.,Neutral,train
+"I would definitely buy this again. Really satisfied, it fits perfectly and feels great.",Positive,train
+"Delivery took four days. It comes in small, medium, and large sizes.",Neutral,train
+I am extremely happy with this purchase.,Positive,train
+"Worth every penny, I could not be happier.",Positive,train
+Cheap plastic that snapped on the first use.,Negative,train
+"Smooth, fast, and a joy to use. Lovely product, great finish and very durable.",Positive,train
+"Setup was confusing and the instructions are useless. Does not work as advertised, completely misleading.",Negative,train
+I ordered this on Monday and it came in a brown box. I have used it a few times so far.,Neutral,train
+"Excellent value for the money, highly recommended. Impressive features at such an affordable price.",Positive,train
+"Do not buy this, it is a total scam. The zipper broke immediately, so annoying.",Negative,train
+The item is the same as the one shown on the website. The warranty period is one year according to the box.,Neutral,train
+Impressive features at such an affordable price.,Positive,train
+"The app keeps crashing and is very slow. Very poor build, the material feels cheap.",Negative,train
+The service was unacceptable and the staff were unhelpful. The food was cold and the service was slow.,Negative,train
+Delivery took four days.,Neutral,train
+"Great design, sturdy build, and simple setup.",Positive,train
+"I am extremely happy with this purchase. A fantastic gift, the recipient was thrilled.",Positive,train
+"Impressive features at such an affordable price. Excellent value for the money, highly recommended.",Positive,train
+The food was cold and the service was slow.,Negative,train
+The colors are vibrant and the material feels premium.,Positive,train
+The box was opened and the item was inside. It runs on two AA batteries.,Neutral,train
+"The product is okay, neither good nor bad.",Neutral,train
+"Really satisfied, it fits perfectly and feels great.",Positive,train
+"Not good at all, I expected much better. Setup was confusing and the instructions are useless.",Negative,train
+"The package contains the device, a charger, and a manual. I ordered this on Monday and it came in a brown box.",Neutral,train
+"Lovely product, great finish and very durable. Really satisfied, it fits perfectly and feels great.",Positive,train
+"Worth every penny, I could not be happier. I am extremely happy with this purchase.",Positive,train
+"Average quality for the price, as expected. The device connects through Bluetooth and Wi-Fi.",Neutral,train
+I will update this review after more use. I have used it a few times so far.,Neutral,train
+Best purchase I have made this year.,Positive,train
+"Do not buy this, it is a total scam. Very poor build, the material feels cheap.",Negative,train
+Very uncomfortable and it hurt my hands. The app keeps crashing and is very slow.,Negative,train
+My family loves it and we use it every day.,Positive,train
+"Top notch quality, I recommend it to everyone.",Positive,train
+"Does not work as advertised, completely misleading.",Negative,train
+I ordered this on Monday and it came in a brown box. The charger is sold separately.,Neutral,train
+"Excellent value for the money, highly recommended. The quality exceeded my expectations.",Positive,train
+"Lovely product, great finish and very durable. A fantastic gift, the recipient was thrilled.",Positive,train
+The battery lasts all day and charges quickly. Works perfectly and looks fantastic.,Positive,test
+I bought it for my office and it is on my desk now. Some features are useful and some are not.,Neutral,train
+"My family loves it and we use it every day. Top notch quality, I recommend it to everyone.",Positive,train
+"Customer service was friendly and solved my issue quickly. Smooth, fast, and a joy to use.",Positive,train
+"It never connected properly and kept disconnecting. Waste of money, I would not recommend it to anyone.",Negative,train
+I received a defective item and nobody replied to my emails.,Negative,train
+"I received an email with the tracking number. Average quality for the price, as expected.",Neutral,train
+The store is located near the main station.,Neutral,train
+"Excellent value for the money, highly recommended. Superb performance and very reliable.",Positive,train
+The item was delivered to the front desk. The item is the same as the one shown on the website.,Neutral,train
+"The device connects through Bluetooth and Wi-Fi. The package contains the device, a charger, and a manual.",Neutral,train
+The screen cracked easily and the sound is dreadful. Setup was confusing and the instructions are useless.,Negative,train
+"Not worth the price, very frustrating to use.",Negative,test
+"The charger is sold separately. It does the job, nothing more and nothing less.",Neutral,train
+"I have used it a few times so far. Average quality for the price, as expected.",Neutral,train
+"Excellent value for the money, highly recommended. Best purchase I have made this year.",Positive,train
+Some features are useful and some are not. The color is slightly different from the photo but acceptable.,Neutral,train
+"The sound quality is outstanding. A fantastic gift, the recipient was thrilled.",Positive,train
+The charger is sold separately.,Neutral,train
+The app is intuitive and runs without any problems. Easy to clean and looks brand new after months.,Positive,test
+The manual explains the setup in six steps. The price is the same as at other stores.,Neutral,test
+"The package contains the device, a charger, and a manual. The product arrived yesterday and it is available in three colors.",Neutral,train
+The software is buggy and freezes all the time. The size was wrong and returning it was a nightmare.,Negative,train
+I am extremely unhappy with this purchase.,Negative,train
+"Really satisfied, it fits perfectly and feels great. I am extremely happy with this purchase.",Positive,train
+"A fantastic gift, the recipient was thrilled. Great design, sturdy build, and simple setup.",Positive,train
+I will update this review after more use. I bought it for my office and it is on my desk now.,Neutral,train
+The quality exceeded my expectations. I would definitely buy this again.,Positive,train
+"My family loves it and we use it every day. Worth every penny, I could not be happier.",Positive,train
+Works perfectly and looks fantastic.,Positive,test
+"Some features are useful and some are not. Average quality for the price, as expected.",Neutral,train
+"Do not buy this, it is a total scam. Waste of money, I would not recommend it to anyone.",Negative,train
+"Great design, sturdy build, and simple setup. I would definitely buy this again.",Positive,train
+The colors are vibrant and the material feels premium. Customer service was friendly and solved my issue quickly.,Positive,train
+Works perfectly and looks fantastic. The app is intuitive and runs without any problems.,Positive,test
+"Absolutely brilliant, it does exactly what it promises. Easy to clean and looks brand new after months.",Positive,test
+Dreadful quality and a complete letdown.,Negative,train
+They charged me twice and ignored my complaint. Customer support was rude and never solved my problem.,Negative,train
+"Worth every penny, I could not be happier. I would definitely buy this again.",Positive,train
+Overpriced for such low quality. It never connected properly and kept disconnecting.,Negative,train
+Customer support was rude and never solved my problem. The food was cold and the service was slow.,Negative,train
+The color is slightly different from the photo but acceptable. The product arrived yesterday and it is available in three colors.,Neutral,train
+"It arrived early and in perfect condition. Excellent value for the money, highly recommended.",Positive,train
+"The product is okay, neither good nor bad. The device connects through Bluetooth and Wi-Fi.",Neutral,train
+"It comes in small, medium, and large sizes. I will update this review after more use.",Neutral,train
+"Worst purchase ever, avoid this seller. The screen cracked easily and the sound is dreadful.",Negative,train
+Some features are useful and some are not.,Neutral,train
+"The box was opened and the item was inside. Average quality for the price, as expected.",Neutral,train
+The product is very disappointing and I regret buying it. The battery drains within a few hours.,Negative,test
+The app keeps crashing and is very slow. Customer support was rude and never solved my problem.,Negative,train
+"The product is okay, neither good nor bad. I have used it a few times so far.",Neutral,train
+"It does the job, nothing more and nothing less. The color is slightly different from the photo but acceptable.",Neutral,train
+"The package contains the device, a charger, and a manual. It runs on two AA batteries.",Neutral,train
+"Cheap plastic that snapped on the first use. Do not buy this, it is a total scam.",Negative,train
+Great product and the seller was very responsive. The colors are vibrant and the material feels premium.,Positive,train
+"Awful experience, I want a refund.",Negative,train
+My family loves it and we use it every day. Customer service was friendly and solved my issue quickly.,Positive,train
+"There is nothing special about it, it is average. I will update this review after more use.",Neutral,train
+"I ordered this on Monday and it came in a brown box. It does the job, nothing more and nothing less.",Neutral,train
+"Waste of money, I would not recommend it to anyone. The screen cracked easily and the sound is dreadful.",Negative,train
+The instructions are included in English and Spanish.,Neutral,train
+This product is amazing and I really love its quality. Best purchase I have made this year.,Positive,train
+The seller shipped it from another city. It is about the size of a paperback book.,Neutral,train
+"Superb performance and very reliable. Amazing screen, bright and sharp.",Positive,train
+"Worth every penny, I could not be happier. It arrived early and in perfect condition.",Positive,train
+I ordered this on Monday and it came in a brown box. Delivery took four days.,Neutral,train
+I would definitely buy this again.,Positive,train
+The item is the same as the one shown on the website.,Neutral,train
+The box was opened and the item was inside.,Neutral,train
+"The package contains the device, a charger, and a manual.",Neutral,train
+The battery lasts all day and charges quickly. The app is intuitive and runs without any problems.,Positive,test
+The battery lasts all day and charges quickly.,Positive,test
+The store is located near the main station. Some features are useful and some are not.,Neutral,train
+"A fantastic gift, the recipient was thrilled. Superb performance and very reliable.",Positive,train
+The product is very disappointing and I regret buying it.,Negative,test
+They charged me twice and ignored my complaint.,Negative,train
+It is a standard model with basic features. I bought it for my office and it is on my desk now.,Neutral,train
+Very comfortable and easy to use. The food was delicious and the portions were generous.,Positive,train
+The charger is sold separately. I received an email with the tracking number.,Neutral,train
+"Five stars, it is exactly what I needed. Best purchase I have made this year.",Positive,train
+Customer support was rude and never solved my problem. I received a defective item and nobody replied to my emails.,Negative,train
+The instructions are included in English and Spanish. I bought it for my office and it is on my desk now.,Neutral,train
+"I would definitely buy this again. Top notch quality, I recommend it to everyone.",Positive,train
+The warranty period is one year according to the box. The charger is sold separately.,Neutral,train
+Impressive features at such an affordable price. Wonderful experience from order to delivery.,Positive,train
+"Impressive features at such an affordable price. A fantastic gift, the recipient was thrilled.",Positive,train
+"Customer support was rude and never solved my problem. Waste of money, I would not recommend it to anyone.",Negative,train
+The warranty period is one year according to the box. The seller shipped it from another city.,Neutral,train
+"Five stars, it is exactly what I needed. The sound quality is outstanding.",Positive,train
+"It comes in small, medium, and large sizes.",Neutral,train
+"Delighted with the service, everything was smooth. Really satisfied, it fits perfectly and feels great.",Positive,train
+Customer support was rude and never solved my problem.,Negative,train
+"Not good at all, I expected much better. Awful experience, I want a refund.",Negative,train
+"Do not buy this, it is a total scam. I received a defective item and nobody replied to my emails.",Negative,train
+"The product is okay, neither good nor bad. It does the job, nothing more and nothing less.",Neutral,train
+"Very poor build, the material feels cheap. Customer support was rude and never solved my problem.",Negative,train
+I bought it for my office and it is on my desk now.,Neutral,train
+The delivery was late and the box was damaged. They charged me twice and ignored my complaint.,Negative,train
+The app is available for Android and iOS. The store is located near the main station.,Neutral,train
+"Dreadful quality and a complete letdown. Terrible quality, it broke after two days.",Negative,train
+Customer service was friendly and solved my issue quickly. The sound quality is outstanding.,Positive,train
+"I am extremely unhappy with this purchase. Does not work as advertised, completely misleading.",Negative,train
+"I am disappointed, it is not as good as the reviews said. It never connected properly and kept disconnecting.",Negative,train
+"There is nothing special about it, it is average. I ordered this on Monday and it came in a brown box.",Neutral,train
+"Does not work as advertised, completely misleading. Worst purchase ever, avoid this seller.",Negative,train
+This product is amazing and I really love its quality. Impressive features at such an affordable price.,Positive,train
+"There is nothing special about it, it is average. The app is available for Android and iOS.",Neutral,train
+I have used it a few times so far. I received an email with the tracking number.,Neutral,train
+Horrible smell and the colors faded after one wash. It stopped working after a week.,Negative,test
+"The product is okay, neither good nor bad. It is a standard model with basic features.",Neutral,train
+"I am extremely unhappy with this purchase. Terrible quality, it broke after two days.",Negative,train
+I will update this review after more use. It runs on two AA batteries.,Neutral,train
+"Customer support was rude and never solved my problem. The zipper broke immediately, so annoying.",Negative,train
+"The food was cold and the service was slow. Not good at all, I expected much better.",Negative,train
+"The store is located near the main station. It comes in small, medium, and large sizes.",Neutral,train
+It weighs about two kilograms and is made of plastic. It was an ordinary purchase and works as described.,Neutral,test
+Customer service was friendly and solved my issue quickly. It arrived early and in perfect condition.,Positive,train
+The software is buggy and freezes all the time.,Negative,train
+The box was opened and the item was inside. The item was delivered to the front desk.,Neutral,train
+The app is available for Android and iOS.,Neutral,train
+Horrible smell and the colors faded after one wash. The battery drains within a few hours.,Negative,test
+It is black with a silver logo on the front.,Neutral,test
+The seller shipped it from another city.,Neutral,train
+Overpriced for such low quality. The service was unacceptable and the staff were unhelpful.,Negative,train
+"Mixed feelings, some parts are fine and others could be better. It is black with a silver logo on the front.",Neutral,test
+I will update this review after more use. The box was opened and the item was inside.,Neutral,train
+"Absolutely brilliant, it does exactly what it promises. Setup took five minutes and it has worked flawlessly since.",Positive,test
+"Delighted with the service, everything was smooth. The food was delicious and the portions were generous.",Positive,train
+Setup was confusing and the instructions are useless.,Negative,train
+I am extremely unhappy with this purchase. The software is buggy and freezes all the time.,Negative,train
+"The size was wrong and returning it was a nightmare. Worst purchase ever, avoid this seller.",Negative,train
+I would definitely buy this again. Wonderful experience from order to delivery.,Positive,train
+"Superb performance and very reliable. A fantastic gift, the recipient was thrilled.",Positive,train
+It runs on two AA batteries.,Neutral,train
+The software is buggy and freezes all the time. I am extremely unhappy with this purchase.,Negative,train
+I will update this review after more use. The charger is sold separately.,Neutral,train
+I have used it a few times so far.,Neutral,train
+"A fantastic gift, the recipient was thrilled. Really satisfied, it fits perfectly and feels great.",Positive,train
+Cheap plastic that snapped on the first use. They charged me twice and ignored my complaint.,Negative,train
+"It is a standard model with basic features. There is nothing special about it, it is average.",Neutral,train
+"The staff were helpful and polite. Really satisfied, it fits perfectly and feels great.",Positive,train
+"The box was opened and the item was inside. The product is okay, neither good nor bad.",Neutral,train
+The product is very disappointing and I regret buying it. It stopped working after a week.,Negative,test
+"Smooth, fast, and a joy to use. Worth every penny, I could not be happier.",Positive,train
+The price is the same as at other stores.,Neutral,test
+I love how lightweight and stylish it is. The sound quality is outstanding.,Positive,train
+The warranty period is one year according to the box. It is a standard model with basic features.,Neutral,train
+"The colors are vibrant and the material feels premium. Top notch quality, I recommend it to everyone.",Positive,train
+"Waste of money, I would not recommend it to anyone. Worst purchase ever, avoid this seller.",Negative,train
+Very comfortable and easy to use. The quality exceeded my expectations.,Positive,train
+"The screen cracked easily and the sound is dreadful. The zipper broke immediately, so annoying.",Negative,train
+Very uncomfortable and it hurt my hands.,Negative,train
+The instructions are included in English and Spanish. The store is located near the main station.,Neutral,train
+The battery lasts all day and charges quickly. Easy to clean and looks brand new after months.,Positive,test
+Customer service was friendly and solved my issue quickly.,Positive,train
+The staff were helpful and polite. Fast delivery and the packaging was perfect.,Positive,train
+"Excellent value for the money, highly recommended.",Positive,train
+Easy to clean and looks brand new after months. Setup took five minutes and it has worked flawlessly since.,Positive,test
+My family loves it and we use it every day. Fast delivery and the packaging was perfect.,Positive,train
+"Average quality for the price, as expected. It has a ten inch screen and two USB ports.",Neutral,train
+It runs on two AA batteries. Delivery took four days.,Neutral,train
+"Waste of money, I would not recommend it to anyone. Customer support was rude and never solved my problem.",Negative,train
+Wonderful experience from order to delivery. Superb performance and very reliable.,Positive,train
+The colors are vibrant and the material feels premium. Very comfortable and easy to use.,Positive,train
+"Bad packaging, missing parts, and no apology. Worst purchase ever, avoid this seller.",Negative,train
+I will update this review after more use. It has a ten inch screen and two USB ports.,Neutral,train
+"It comes in small, medium, and large sizes. The charger is sold separately.",Neutral,train
+"Worst purchase ever, avoid this seller.",Negative,train
+"Delighted with the service, everything was smooth. Smooth, fast, and a joy to use.",Positive,train
+"I have used it a few times so far. There is nothing special about it, it is average.",Neutral,train
+"The product is okay, neither good nor bad. Average quality for the price, as expected.",Neutral,train
+"I received a defective item and nobody replied to my emails. Terrible quality, it broke after two days.",Negative,train
+The app keeps crashing and is very slow. The software is buggy and freezes all the time.,Negative,train
+Customer support was rude and never solved my problem. The delivery was late and the box was damaged.,Negative,train
+"It is a standard model with basic features. The package contains the device, a charger, and a manual.",Neutral,train
+"Amazing screen, bright and sharp.",Positive,train
+"The food was cold and the service was slow. Awful experience, I want a refund.",Negative,train
+It is about the size of a paperback book. It runs on two AA batteries.,Neutral,train
+"Smooth, fast, and a joy to use. Excellent value for the money, highly recommended.",Positive,train
+"The size was wrong and returning it was a nightmare. Terrible quality, it broke after two days.",Negative,train
+"It comes in small, medium, and large sizes. The instructions are included in English and Spanish.",Neutral,train
+"It never connected properly and kept disconnecting. Do not buy this, it is a total scam.",Negative,train
+"Average quality for the price, as expected. I will update this review after more use.",Neutral,train
+"Bad packaging, missing parts, and no apology.",Negative,train
+Superb performance and very reliable. This product is amazing and I really love its quality.,Positive,train
+"Waste of money, I would not recommend it to anyone. Poor performance and the fan is extremely loud.",Negative,train
+I received a defective item and nobody replied to my emails. The size was wrong and returning it was a nightmare.,Negative,train
+"Excellent value for the money, highly recommended. Delighted with the service, everything was smooth.",Positive,train
+"Five stars, it is exactly what I needed. Top notch quality, I recommend it to everyone.",Positive,train
+"Excellent value for the money, highly recommended. I love how lightweight and stylish it is.",Positive,train
+"Does not work as advertised, completely misleading. The service was unacceptable and the staff were unhelpful.",Negative,train
+"Not worth the price, very frustrating to use. The product is very disappointing and I regret buying it.",Negative,test
+Poor performance and the fan is extremely loud.,Negative,train
+The instructions are included in English and Spanish. The product arrived yesterday and it is available in three colors.,Neutral,train
+The sound quality is outstanding.,Positive,train
+The store is located near the main station. The color is slightly different from the photo but acceptable.,Neutral,train
+Dreadful quality and a complete letdown. The screen cracked easily and the sound is dreadful.,Negative,train
+Overpriced for such low quality. They charged me twice and ignored my complaint.,Negative,train
+"It does the job, nothing more and nothing less. The store is located near the main station.",Neutral,train
+"It is noisy, flimsy, and constantly overheats. Worst purchase ever, avoid this seller.",Negative,train
+"Absolutely brilliant, it does exactly what it promises. The app is intuitive and runs without any problems.",Positive,test
+It weighs about two kilograms and is made of plastic. The price is the same as at other stores.,Neutral,test
+"Excellent value for the money, highly recommended. Worth every penny, I could not be happier.",Positive,train
+"A fantastic gift, the recipient was thrilled. Very comfortable and easy to use.",Positive,train
+The staff were helpful and polite. I love how lightweight and stylish it is.,Positive,train
+"Great design, sturdy build, and simple setup. Really satisfied, it fits perfectly and feels great.",Positive,train
+It is about the size of a paperback book. The charger is sold separately.,Neutral,train
+Very comfortable and easy to use.,Positive,train
+The battery drains within a few hours.,Negative,test
+The charger is sold separately. It is a standard model with basic features.,Neutral,train
+"Five stars, it is exactly what I needed. My family loves it and we use it every day.",Positive,train
+The delivery was late and the box was damaged. Cheap plastic that snapped on the first use.,Negative,train
+This product is amazing and I really love its quality.,Positive,train
+"The battery lasts all day and charges quickly. Absolutely brilliant, it does exactly what it promises.",Positive,test
+I would definitely buy this again. The food was delicious and the portions were generous.,Positive,train
+"Average quality for the price, as expected. The package contains the device, a charger, and a manual.",Neutral,train
+"It does the job, nothing more and nothing less. The box was opened and the item was inside.",Neutral,train
+I have used it a few times so far. I will update this review after more use.,Neutral,train
+"Terrible quality, it broke after two days. I am disappointed, it is not as good as the reviews said.",Negative,train
+"Setup was confusing and the instructions are useless. Not good at all, I expected much better.",Negative,train
+The store is located near the main station. It runs on two AA batteries.,Neutral,train
+The menu has vegetarian and non vegetarian options. The device connects through Bluetooth and Wi-Fi.,Neutral,train
+Horrible smell and the colors faded after one wash. The product looks nothing like the pictures.,Negative,test
+"I am disappointed, it is not as good as the reviews said. The food was cold and the service was slow.",Negative,train
+The service was unacceptable and the staff were unhelpful. It never connected properly and kept disconnecting.,Negative,train
+Setup was confusing and the instructions are useless. The service was unacceptable and the staff were unhelpful.,Negative,train
+"Awful experience, I want a refund. I am extremely unhappy with this purchase.",Negative,train
+I have used it a few times so far. It has a ten inch screen and two USB ports.,Neutral,train
+"It is noisy, flimsy, and constantly overheats. It never connected properly and kept disconnecting.",Negative,train
+"Mixed feelings, some parts are fine and others could be better. It was an ordinary purchase and works as described.",Neutral,test
+The charger is sold separately. The seller shipped it from another city.,Neutral,train
+It never connected properly and kept disconnecting. The size was wrong and returning it was a nightmare.,Negative,train
+The device connects through Bluetooth and Wi-Fi.,Neutral,train
+"Awful experience, I want a refund. The food was cold and the service was slow.",Negative,train
+"Customer support was rude and never solved my problem. Worst purchase ever, avoid this seller.",Negative,train
+"Absolutely brilliant, it does exactly what it promises. Works perfectly and looks fantastic.",Positive,test
+The quality exceeded my expectations. This product is amazing and I really love its quality.,Positive,train
+"Does not work as advertised, completely misleading. Bad packaging, missing parts, and no apology.",Negative,train
+It is a standard model with basic features. Some features are useful and some are not.,Neutral,train
+The delivery was late and the box was damaged.,Negative,train
+"Terrible quality, it broke after two days. Awful experience, I want a refund.",Negative,train
+The screen cracked easily and the sound is dreadful. The software is buggy and freezes all the time.,Negative,train
+I love how lightweight and stylish it is. The quality exceeded my expectations.,Positive,train
+Wonderful experience from order to delivery. Great product and the seller was very responsive.,Positive,train
+It is a standard model with basic features. I have used it a few times so far.,Neutral,train
+"A fantastic gift, the recipient was thrilled.",Positive,train
+It has a ten inch screen and two USB ports. I bought it for my office and it is on my desk now.,Neutral,train
+It weighs about two kilograms and is made of plastic.,Neutral,test
+The staff were helpful and polite. Best purchase I have made this year.,Positive,train
+"Average quality for the price, as expected. The charger is sold separately.",Neutral,train
+This product is amazing and I really love its quality. The food was delicious and the portions were generous.,Positive,train
+It never connected properly and kept disconnecting. The service was unacceptable and the staff were unhelpful.,Negative,train
+"The sound quality is outstanding. Great design, sturdy build, and simple setup.",Positive,train
+"It comes in small, medium, and large sizes. The app is available for Android and iOS.",Neutral,train
+"Waste of money, I would not recommend it to anyone. Does not work as advertised, completely misleading.",Negative,train
+It is a standard model with basic features. The app is available for Android and iOS.,Neutral,train
+I will update this review after more use.,Neutral,train
+"Excellent value for the money, highly recommended. Amazing screen, bright and sharp.",Positive,train
+It stopped working after a week. The product looks nothing like the pictures.,Negative,test
+Some features are useful and some are not. The warranty period is one year according to the box.,Neutral,train
+"The staff were helpful and polite. Great design, sturdy build, and simple setup.",Positive,train
+The warranty period is one year according to the box.,Neutral,train
+"The service was unacceptable and the staff were unhelpful. The zipper broke immediately, so annoying.",Negative,train
+"The zipper broke immediately, so annoying. The food was cold and the service was slow.",Negative,train
+"Smooth, fast, and a joy to use.",Positive,train
+"Poor performance and the fan is extremely loud. Does not work as advertised, completely misleading.",Negative,train
+Superb performance and very reliable. I am extremely happy with this purchase.,Positive,train
+The box was opened and the item was inside. I will update this review after more use.,Neutral,train
+"Cheap plastic that snapped on the first use. Waste of money, I would not recommend it to anyone.",Negative,train
+Works perfectly and looks fantastic. Easy to clean and looks brand new after months.,Positive,test
+"Not worth the price, very frustrating to use. Horrible smell and the colors faded after one wash.",Negative,test
+The manual explains the setup in six steps. It was an ordinary purchase and works as described.,Neutral,test
+Impressive features at such an affordable price. I am extremely happy with this purchase.,Positive,train
+Customer support was rude and never solved my problem. The size was wrong and returning it was a nightmare.,Negative,train
+The manual explains the setup in six steps.,Neutral,test
+The app keeps crashing and is very slow. Setup was confusing and the instructions are useless.,Negative,train
+"It is noisy, flimsy, and constantly overheats. The zipper broke immediately, so annoying.",Negative,train
+"My family loves it and we use it every day. Smooth, fast, and a joy to use.",Positive,train
+I received an email with the tracking number.,Neutral,train
+"Superb performance and very reliable. Lovely product, great finish and very durable.",Positive,train
+"The warranty period is one year according to the box. The package contains the device, a charger, and a manual.",Neutral,train
+The app keeps crashing and is very slow.,Negative,train
+The warranty period is one year according to the box. I received an email with the tracking number.,Neutral,train
+"Waste of money, I would not recommend it to anyone.",Negative,train
+It is black with a silver logo on the front. The price is the same as at other stores.,Neutral,test
+"It does the job, nothing more and nothing less. It runs on two AA batteries.",Neutral,train
+"I am disappointed, it is not as good as the reviews said.",Negative,train
+The app is intuitive and runs without any problems. Setup took five minutes and it has worked flawlessly since.,Positive,test
+The quality exceeded my expectations. Great product and the seller was very responsive.,Positive,train
+The warranty period is one year according to the box. I bought it for my office and it is on my desk now.,Neutral,train
+The sound quality is outstanding. Impressive features at such an affordable price.,Positive,train
+The product arrived yesterday and it is available in three colors.,Neutral,train
+Poor performance and the fan is extremely loud. Dreadful quality and a complete letdown.,Negative,train
+"Cheap plastic that snapped on the first use. Worst purchase ever, avoid this seller.",Negative,train
+The staff were helpful and polite.,Positive,train
+The delivery was late and the box was damaged. Overpriced for such low quality.,Negative,train
+"It comes in small, medium, and large sizes. The warranty period is one year according to the box.",Neutral,train
+The battery lasts all day and charges quickly. Setup took five minutes and it has worked flawlessly since.,Positive,test
+"Bad packaging, missing parts, and no apology. Awful experience, I want a refund.",Negative,train
+It is a standard model with basic features. The device connects through Bluetooth and Wi-Fi.,Neutral,train
+The screen cracked easily and the sound is dreadful.,Negative,train
+"The package contains the device, a charger, and a manual. The charger is sold separately.",Neutral,train
+The size was wrong and returning it was a nightmare. Setup was confusing and the instructions are useless.,Negative,train
+I will update this review after more use. The color is slightly different from the photo but acceptable.,Neutral,train
+"Average quality for the price, as expected.",Neutral,train
+It never connected properly and kept disconnecting. Customer support was rude and never solved my problem.,Negative,train
+"Do not buy this, it is a total scam. It is noisy, flimsy, and constantly overheats.",Negative,train
+This product is amazing and I really love its quality. The staff were helpful and polite.,Positive,train
+"Best purchase I have made this year. A fantastic gift, the recipient was thrilled.",Positive,train
+"Absolutely brilliant, it does exactly what it promises.",Positive,test
+"There is nothing special about it, it is average.",Neutral,train
+"I would definitely buy this again. Excellent value for the money, highly recommended.",Positive,train
+I received an email with the tracking number. The box was opened and the item was inside.,Neutral,train
+"Smooth, fast, and a joy to use. Great product and the seller was very responsive.",Positive,train
+It has a ten inch screen and two USB ports. Some features are useful and some are not.,Neutral,train
+"Not worth the price, very frustrating to use. The product looks nothing like the pictures.",Negative,test
+"I am disappointed, it is not as good as the reviews said. Setup was confusing and the instructions are useless.",Negative,train
+The seller shipped it from another city. It is a standard model with basic features.,Neutral,train
+My family loves it and we use it every day. Best purchase I have made this year.,Positive,train
+It was an ordinary purchase and works as described. The price is the same as at other stores.,Neutral,test
+Wonderful experience from order to delivery.,Positive,train
+The size was wrong and returning it was a nightmare.,Negative,train
+"Superb performance and very reliable. Five stars, it is exactly what I needed.",Positive,train
+"Five stars, it is exactly what I needed. Delighted with the service, everything was smooth.",Positive,train
+"Worst purchase ever, avoid this seller. The app keeps crashing and is very slow.",Negative,train
+The item was delivered to the front desk.,Neutral,train
+The instructions are included in English and Spanish. The item is the same as the one shown on the website.,Neutral,train
+"Customer service was friendly and solved my issue quickly. Top notch quality, I recommend it to everyone.",Positive,train

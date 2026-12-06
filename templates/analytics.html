@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block title %}Analytics{% endblock %}
+{% block page %}analytics{% endblock %}
+{% block heading %}Analytics{% endblock %}
+{% block subheading %}Sentiment percentages and customer satisfaction overview{% endblock %}
+
+{% block content %}
+<section class="stats-grid">
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-pos"><i class="bi bi-emoji-smile"></i></span>
+    <div><p class="stat-label">Positive</p><h3 class="stat-value" id="pctPositive">0%</h3></div>
+  </article>
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-neg"><i class="bi bi-emoji-frown"></i></span>
+    <div><p class="stat-label">Negative</p><h3 class="stat-value" id="pctNegative">0%</h3></div>
+  </article>
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-neu"><i class="bi bi-emoji-neutral"></i></span>
+    <div><p class="stat-label">Neutral</p><h3 class="stat-value" id="pctNeutral">0%</h3></div>
+  </article>
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-blue"><i class="bi bi-chat-square-text"></i></span>
+    <div><p class="stat-label">Total Reviews</p><h3 class="stat-value" id="anTotal">0</h3></div>
+  </article>
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-blue"><i class="bi bi-speedometer2"></i></span>
+    <div><p class="stat-label">Avg. Confidence</p><h3 class="stat-value" id="anConfidence">0%</h3></div>
+  </article>
+</section>
+
+<section class="card empty-state hidden" id="analyticsEmpty">
+  <i class="bi bi-bar-chart-line"></i>
+  <h3>No data to analyze yet</h3>
+  <p>Charts and satisfaction insights appear after you analyze some reviews.</p>
+  <a href="{{ url_for('analyzer') }}" class="btn btn-primary"><i class="bi bi-stars"></i> Analyze a review</a>
+</section>
+
+<div id="analyticsContent" class="hidden">
+  <section class="grid-2">
+    <article class="card">
+      <div class="card-head"><h2>Sentiment Distribution</h2><span class="muted">Doughnut chart</span></div>
+      <div class="chart-box"><canvas id="doughnutChart"></canvas></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h2>7-Day Trend</h2><span class="muted">Reviews per day</span></div>
+      <div class="chart-box"><canvas id="trendChart"></canvas></div>
+    </article>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Customer Satisfaction Overview</h2>
+      <span class="badge" id="satisfactionBadge"></span>
+    </div>
+
+    <div class="stack-bar">
+      <div class="stack-seg seg-pos" id="stackPos"></div>
+      <div class="stack-seg seg-neu" id="stackNeu"></div>
+      <div class="stack-seg seg-neg" id="stackNeg"></div>
+    </div>
+    <div class="stack-legend">
+      <span><i class="dot dot-pos"></i> Positive <strong id="legendPos"></strong></span>
+      <span><i class="dot dot-neu"></i> Neutral <strong id="legendNeu"></strong></span>
+      <span><i class="dot dot-neg"></i> Negative <strong id="legendNeg"></strong></span>
+    </div>
+
+    <div class="net-score">
+      <div>
+        <p class="stat-label">Net sentiment score</p>
+        <h3 class="stat-value" id="netScore">0</h3>
+      </div>
+      <p class="muted">Net sentiment = Positive % minus Negative %. It ranges from −100 (all negative)
+        to +100 (all positive). The satisfaction level is a simple rule of thumb based on this score.</p>
+    </div>
+  </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+{% endblock %}

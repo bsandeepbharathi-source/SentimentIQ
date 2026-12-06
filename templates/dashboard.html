@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard{% endblock %}
+{% block page %}dashboard{% endblock %}
+{% block heading %}Dashboard{% endblock %}
+{% block subheading %}A live overview of your customer sentiment{% endblock %}
+
+{% block content %}
+<section class="stats-grid">
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-blue"><i class="bi bi-chat-square-text"></i></span>
+    <div><p class="stat-label">Total Reviews</p><h3 class="stat-value" id="statTotal">0</h3></div>
+  </article>
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-pos"><i class="bi bi-emoji-smile"></i></span>
+    <div><p class="stat-label">Positive</p><h3 class="stat-value" id="statPositive">0</h3></div>
+  </article>
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-neg"><i class="bi bi-emoji-frown"></i></span>
+    <div><p class="stat-label">Negative</p><h3 class="stat-value" id="statNegative">0</h3></div>
+  </article>
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-neu"><i class="bi bi-emoji-neutral"></i></span>
+    <div><p class="stat-label">Neutral</p><h3 class="stat-value" id="statNeutral">0</h3></div>
+  </article>
+  <article class="card stat-card fade-in">
+    <span class="stat-icon icon-blue"><i class="bi bi-percent"></i></span>
+    <div><p class="stat-label">Positive Sentiment</p><h3 class="stat-value" id="statPositivePct">0%</h3></div>
+  </article>
+</section>
+
+<section class="card empty-state hidden" id="dashboardEmpty">
+  <i class="bi bi-inbox"></i>
+  <h3>No reviews analyzed yet</h3>
+  <p>Analyze your first customer review and this dashboard will fill up with real data.</p>
+  <a href="{{ url_for('analyzer') }}" class="btn btn-primary"><i class="bi bi-stars"></i> Analyze a review</a>
+</section>
+
+<div id="dashboardContent" class="hidden">
+  <section class="grid-2">
+    <article class="card">
+      <div class="card-head"><h2>Sentiment Distribution</h2><span class="muted">Pie chart</span></div>
+      <div class="chart-box"><canvas id="pieChart"></canvas></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h2>Reviews by Sentiment</h2><span class="muted">Bar chart</span></div>
+      <div class="chart-box"><canvas id="barChart"></canvas></div>
+    </article>
+  </section>
+
+  <section class="grid-2 grid-wide-left">
+    <article class="card">
+      <div class="card-head">
+        <h2>Recent Reviews</h2>
+        <a href="{{ url_for('history') }}" class="link">View all <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div id="recentList"></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><h2>Sentiment Summary</h2></div>
+      <p class="summary-text" id="summaryText"></p>
+      <ul class="summary-list" id="summaryList"></ul>
+    </article>
+  </section>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+{% endblock %}

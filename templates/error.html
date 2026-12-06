@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block title %}{{ title }}{% endblock %}
+{% block page %}error{% endblock %}
+{% block heading %}{{ code }}{% endblock %}
+{% block subheading %}{{ title }}{% endblock %}
+
+{% block content %}
+<section class="card empty-state">
+  <i class="bi bi-exclamation-triangle"></i>
+  <h3>{{ title }}</h3>
+  <p>{{ message }}</p>
+  <a href="{{ url_for('dashboard') }}" class="btn btn-primary"><i class="bi bi-house"></i> Back to dashboard</a>
+</section>
+{% endblock %}
